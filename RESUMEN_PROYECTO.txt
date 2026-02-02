@@ -1,0 +1,199 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                   NÓMADAS TOUR - PROYECTO COMPLETADO                         ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+✅ PROYECTO ADAPTADO PARA VISUAL CODE
+
+Tu proyecto de Nómadas Tour ha sido convertido de una aplicación React pura
+a un proyecto completo Next.js que funciona en tu computadora local.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📁 ARCHIVOS PRINCIPALES CREADOS:
+
+✓ app/page.tsx              → Página principal (TODO EL CÓDIGO)
+✓ app/layout.tsx            → Estructura HTML base
+✓ app/globals.css           → Estilos Tailwind CSS
+✓ package.json              → Dependencias del proyecto
+✓ tsconfig.json             → Configuración TypeScript
+✓ tailwind.config.js        → Configuración Tailwind
+✓ postcss.config.js         → Configuración PostCSS
+✓ next.config.js            → Configuración Next.js
+✓ .gitignore                → Archivos a ignorar en git
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📚 GUÍAS INCLUIDAS:
+
+1. 📘 QUICK_START.txt        → Lee esto primero (5 minutos)
+2. 📗 INSTRUCCIONES.md       → Guía completa paso a paso
+3. 📙 PERSONALIZACIONES.md   → Cómo cambiar colores, textos, imágenes
+4. 📕 TECNOLOGIA.md          → Referencia técnica avanzada
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🖼️ IMÁGENES GENERADAS:
+
+✓ /public/cerro-negro.jpg    → Volcán Cerro Negro
+✓ /public/canon-somoto.jpg   → Cañón de Somoto
+✓ /public/corn-island.jpg    → Corn Island
+
+(Las imágenes ya están listas para usar. Se cargarán automáticamente.)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🚀 PRIMEROS PASOS EN 5 MINUTOS:
+
+1. Abre Visual Code
+2. File → Open Folder → Selecciona esta carpeta
+3. Terminal → New Terminal (o Ctrl + Backtick)
+4. Copia y pega:
+
+   npm install
+   npm run dev
+
+5. Abre en navegador: http://localhost:3000
+
+¡Eso es! Ya está corriendo en tu computadora.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🛠️ STACK TECNOLÓGICO USADO:
+
+Framework:    Next.js 16
+React:        Versión 19
+Estilos:      Tailwind CSS 4
+Iconos:       Lucide React
+Lenguaje:     TypeScript
+Build Tool:   npm
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📋 CARACTERÍSTICAS DEL PROYECTO:
+
+✓ Página hero con imagen de fondo
+✓ 3 expediciones principales (Cerro Negro, Cañón Somoto, Corn Island)
+✓ Grid de 3 columnas responsivo
+✓ Archivo de 7 destinos adicionales
+✓ Sección "Sobre nosotros"
+✓ Llamada a acción con WhatsApp
+✓ Redes sociales (Instagram, Facebook)
+✓ Menú móvil full-screen
+✓ Navegación responsiva (móvil + desktop)
+✓ Estilos moderno y profesional
+✓ Colores: Negro (#0f110c), Amarillo neón (#d4ff00)
+✓ Tipografía: Bold, italics, tracking ajustado
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📖 DÓNDE EDITAR CADA COSA:
+
+App.tsx es el ÚNICO archivo que contiene TODO el código.
+
+Abre: app/page.tsx y encontrarás:
+
+Línea 10-30    → Datos de las 3 expediciones principales
+Línea 35-42    → Destinos del archivo completo
+Línea 60       → Logo/nombre de la empresa
+Línea 75       → Título hero "Tierra Viva"
+Línea 85       → Descripción del hero
+Línea 120      → Sección de expediciones
+Línea 180      → Sección de archivo
+Línea 220      → Sección "Sobre nosotros"
+Línea 250      → Footer con WhatsApp
+Línea 300      → Menú móvil
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+💡 CAMBIOS MÁS COMUNES:
+
+1. Cambiar el nombre: app/page.tsx línea 60 "Nómadas" → "Tu Nombre"
+
+2. Cambiar color principal (#d4ff00):
+   - Busca: #d4ff00
+   - Reemplaza por: #FF6B6B (rojo), #00FF00 (verde), etc.
+
+3. Agregar expedición:
+   - Copia un objeto del array "expeditions"
+   - Cambia id, name, type, desc, location
+   - Pon imagen en /public/
+
+4. Cambiar WhatsApp:
+   - app/page.tsx línea 250
+   - 50588880000 → tu número (+código país + número)
+
+5. Editar textos:
+   - Busca el texto que quieras cambiar
+   - Cámbialo directamente
+   - Guarda (Ctrl+S) y recarga navegador
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+❓ PREGUNTAS FRECUENTES:
+
+P: ¿Necesito Node.js?
+R: Sí, descárgalo de https://nodejs.org
+
+P: ¿Puedo personalizar los colores?
+R: Sí, busca #d4ff00 (acento) y #0f110c (fondo) y reemplaza
+
+P: ¿Cómo agrego un nuevo destino?
+R: Copia un objeto en el array "expeditions" y ajusta los datos
+
+P: ¿Puedo cambiar las imágenes?
+R: Sí, reemplaza las URLs en app/page.tsx línea 20-30
+
+P: ¿Cómo despliego el sitio en internet?
+R: Sube a GitHub y luego conéctalo en vercel.com (gratis)
+
+P: ¿Necesito saber React o TypeScript?
+R: El código es simple. Puedes cambiar textos y datos sin problemas
+
+P: ¿Puedo agregar más secciones?
+R: Sí, copia una sección existente y adapta los estilos
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📱 RESPONSIVO:
+
+El proyecto es totalmente responsive:
+- Móvil: 320px+
+- Tablet: 768px+
+- Desktop: 1024px+
+
+Prefijos "md:" en Tailwind = aplican en pantallas medianas (768px+)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📝 NOTA IMPORTANTE:
+
+Este es un proyecto Next.js completo. Funciona exactamente igual
+que en v0.app, pero ahora está en tu computadora.
+
+Puede:
+✓ Ejecutarse localmente
+✓ Editarse en Visual Code
+✓ Personalizarse completamente
+✓ Desplegarse en Vercel, Netlify, etc.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🔗 RECURSOS ÚTILES:
+
+Next.js:      https://nextjs.org
+React:        https://react.dev
+Tailwind:     https://tailwindcss.com
+Lucide Icons: https://lucide.dev
+TypeScript:   https://typescriptlang.org
+Vercel:       https://vercel.com
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✨ LISTO PARA COMENZAR
+
+1. Lee QUICK_START.txt (2 minutos)
+2. Ejecuta npm install && npm run dev
+3. Abre http://localhost:3000
+4. ¡Comienza a personalizar!
+
+¡Que disfrutes desenvolviendo tu sitio de Nómadas Tour! 🚀

@@ -1,0 +1,247 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                   CHECKLIST DE VERIFICACIÓN DEL PROYECTO                     ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+Utiliza este checklist para verificar que todo está instalado y funcionando
+correctamente antes de empezar.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+PARTE 1: REQUISITOS PREVIOS
+
+□ Node.js instalado
+  ¿Cómo verificar? En terminal: node --version
+  ¿Resultado esperado? v18.0.0 o superior
+
+□ npm instalado
+  ¿Cómo verificar? En terminal: npm --version
+  ¿Resultado esperado? 9.0.0 o superior
+
+□ Visual Code instalado
+  ¿Cómo verificar? Abre Visual Code
+  ¿Resultado esperado? Se abre sin problemas
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+PARTE 2: ARCHIVOS DEL PROYECTO
+
+□ Carpeta app/
+  ├─ page.tsx           ✓ Existe
+  ├─ layout.tsx         ✓ Existe
+  └─ globals.css        ✓ Existe
+
+□ Carpeta public/
+  ├─ cerro-negro.jpg    ✓ Existe
+  ├─ canon-somoto.jpg   ✓ Existe
+  └─ corn-island.jpg    ✓ Existe
+
+□ Archivos de configuración
+  ├─ package.json       ✓ Existe
+  ├─ tsconfig.json      ✓ Existe
+  ├─ next.config.js     ✓ Existe
+  ├─ tailwind.config.js ✓ Existe
+  └─ postcss.config.js  ✓ Existe
+
+□ Archivos de ayuda
+  ├─ README.md          ✓ Existe
+  ├─ COMIENZA_AQUI.txt  ✓ Existe
+  ├─ QUICK_START.txt    ✓ Existe
+  ├─ INSTRUCCIONES.md   ✓ Existe
+  ├─ PERSONALIZACIONES.md ✓ Existe
+  ├─ COMANDOS.txt       ✓ Existe
+  ├─ TECNOLOGIA.md      ✓ Existe
+  ├─ RESUMEN_PROYECTO.txt ✓ Existe
+  └─ VERIFICACION.txt   ✓ Existe (este archivo)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+PARTE 3: INSTALACIÓN DE DEPENDENCIAS
+
+□ npm install completó sin errores
+  ¿Cómo hacerlo?
+  1. Abre terminal en Visual Code (Ctrl + Backtick)
+  2. Escribe: npm install
+  3. Espera a que termine
+  
+  ¿Resultado esperado? "added X packages"
+  ¿Tiempo esperado? 2-5 minutos
+
+□ Carpeta node_modules creada
+  ¿Cómo verificar? Busca carpeta node_modules en proyecto
+  ¿Resultado esperado? Existe con muchas subcarpetas
+
+□ Archivo package-lock.json generado
+  ¿Cómo verificar? Busca package-lock.json en raíz
+  ¿Resultado esperado? Existe
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+PARTE 4: INICIAR SERVIDOR
+
+□ Servidor inicia sin errores
+  ¿Cómo hacerlo?
+  1. Terminal: npm run dev
+  
+  ¿Resultado esperado?
+  ▲ Next.js 16.0.10
+  - Local:        http://localhost:3000
+  - Environments: .env.local
+  
+  ¿Tiempo esperado? 5-10 segundos
+
+□ No hay errores en la consola
+  ¿Cómo verificar? Mira la terminal
+  ¿Resultado esperado? Puedes ver "compiled successfully"
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+PARTE 5: VER EN NAVEGADOR
+
+□ Abre navegador en http://localhost:3000
+  ¿Qué ves?
+  
+  ✓ Logo de Nómadas Tour (brújula amarilla)
+  ✓ Navegación en la parte superior
+  ✓ Título "Tierra" con "Viva" en amarillo neón
+  ✓ Descripción "Nómadas Tour es la puerta a..."
+  ✓ Botón amarillo "Explorar Expediciones"
+  ✓ Sección "Nuestros Pilares" con 3 cuadros
+  ✓ Las imágenes de Cerro Negro, Cañón Somoto, Corn Island
+  ✓ Sección "Archivo de Expediciones"
+  ✓ Lista de 7 destinos
+  ✓ Sección "Cultura de Exploración"
+  ✓ Foto grande en la derecha
+  ✓ Footer con "¿Próximo Paso?"
+  ✓ Botón WhatsApp
+  ✓ Iconos de Instagram y Facebook
+
+□ Los colores se ven correctamente
+  ✓ Fondo oscuro (negro/gris muy oscuro)
+  ✓ Texto claro (blanco/gris claro)
+  ✓ Acentos amarillo neón (#d4ff00)
+
+□ Las imágenes se cargan
+  ✓ Cerro Negro visible
+  ✓ Cañón Somoto visible
+  ✓ Corn Island visible
+
+□ La página es responsive
+  - Intenta hacerla más pequeña (F12 → responsivo)
+  - El menú móvil debería aparecer en pantallas pequeñas
+  - Los textos deberían ajustarse
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+PARTE 6: PROBAR FUNCIONALIDAD
+
+□ Hot reload funciona
+  ¿Cómo? Edita app/page.tsx (cambia un texto cualquiera)
+  ¿Resultado esperado? La página se recarga automáticamente en navegador
+
+□ Menú móvil funciona
+  ¿Cómo? Reduce navegador (F12 → toggle device toolbar)
+  ¿Resultado esperado? Aparece botón hamburguesa en móvil
+
+□ Hover effects funcionan
+  ¿Cómo? Pasa mouse sobre botones
+  ¿Resultado esperado? Los botones cambian color/escala
+
+□ Enlaces funcionan
+  ¿Cómo? Haz click en un destino
+  ¿Resultado esperado? La página se desplaza a esa sección
+
+□ WhatsApp link funciona
+  ¿Cómo? Haz click en botón WhatsApp
+  ¿Resultado esperado? Intenta abrir WhatsApp (o error 404 es normal)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+PARTE 7: PROBLEMAS COMUNES Y SOLUCIONES
+
+Si encontraste un problema, marca cuál:
+
+□ "npm: command not found"
+  ✓ Solución: Instala Node.js desde https://nodejs.org
+  ✓ Reinicia la terminal después de instalar
+
+□ "Port 3000 is already in use"
+  ✓ Solución: npm run dev -- -p 3001
+  ✓ O: Cierra otros programas que usen puerto 3000
+
+□ Las imágenes no se cargan
+  ✓ Solución 1: Verifica que existan en /public
+  ✓ Solución 2: Recarga página (F5)
+  ✓ Solución 3: Abre DevTools (F12) y mira la consola de errores
+
+□ Los cambios no aparecen
+  ✓ Solución 1: Guarda el archivo (Ctrl+S)
+  ✓ Solución 2: Recarga página (F5)
+  ✓ Solución 3: Detén servidor (Ctrl+C) y reinicia (npm run dev)
+
+□ Terminal congelada o errores raros
+  ✓ Solución: Presiona Ctrl+C varias veces
+  ✓ Cierra terminal y abre nueva
+  ✓ Si persiste: rm -rf node_modules && npm install
+
+□ "EACCES: permission denied"
+  ✓ Solución: Prefija con sudo: sudo npm install
+  ✓ O: Cambia permisos de carpeta
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+PARTE 8: PRIMER CAMBIO (PRUEBA DE FUEGO)
+
+Haz esto para confirmar que todo funciona:
+
+□ Abre app/page.tsx en Visual Code
+
+□ Busca la línea que dice "Tierra" (aprox. línea 75)
+  Encontraste algo que se parece a:
+  ```
+  <h2 className="...">
+    Tierra <br /> <span className="text-[#d4ff00]">Viva</span>
+  </h2>
+  ```
+
+□ Cambia "Tierra" por "HOLA"
+
+□ Cambia "Viva" por "MUNDO"
+
+□ Guarda (Ctrl+S)
+
+□ Ve al navegador
+
+□ ¿Aparece "HOLA MUNDO"?
+  ✓ SÍ - ¡TODO FUNCIONA!
+  ✗ NO - Ve a "PARTE 7: Problemas comunes"
+
+□ Deshacer el cambio (Ctrl+Z) si lo deseas
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+RESULTADO FINAL:
+
+Si marcaste TODO ✓ en todas las secciones:
+
+✅ ¡EL PROYECTO ESTÁ 100% FUNCIONAL!
+
+Puedes comenzar a:
+• Personalizar colores
+• Cambiar textos
+• Agregar destinos nuevos
+• Cambiar imágenes
+• Explorar todas las características
+
+Si falta algo, ve a "PARTE 7" y sigue la solución.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+GUÍA SIGUIENTE:
+
+✓ Ahora lee: COMIENZA_AQUI.txt
+✓ O si tienes prisa: QUICK_START.txt
+✓ O si quieres personalizar: PERSONALIZACIONES.md
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+¡Felicidades! Tu proyecto Next.js de Nómadas Tour está listo. 🚀

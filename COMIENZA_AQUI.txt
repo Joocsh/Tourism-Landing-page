@@ -1,0 +1,304 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                                                                              ║
+║                  👋 BIENVENIDO A NÓMADAS TOUR                               ║
+║                                                                              ║
+║          Tu proyecto Next.js está listo para ejecutarse localmente          ║
+║                                                                              ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+
+¿POR DÓNDE EMPIEZO?
+
+Hay 3 caminos según tu experiencia:
+
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│  OPCIÓN 1️⃣  - QUIERO EMPEZAR AHORA (RECOMENDADO)                           │
+│  ↓                                                                           │
+│  Lee: QUICK_START.txt                                                       │
+│  Tiempo: 5 minutos                                                          │
+│  Qué haces: npm install → npm run dev → ¡Listo!                            │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│  OPCIÓN 2️⃣  - QUIERO APRENDER BIEN                                         │
+│  ↓                                                                           │
+│  Lee: INSTRUCCIONES.md                                                      │
+│  Tiempo: 20 minutos                                                         │
+│  Qué haces: Aprende paso a paso sin prisa                                   │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│  OPCIÓN 3️⃣  - QUIERO PERSONALIZAR AHORA                                    │
+│  ↓                                                                           │
+│  Lee: PERSONALIZACIONES.md                                                  │
+│  Tiempo: 15 minutos                                                         │
+│  Qué haces: Cambia colores, textos e imágenes según tus necesidades        │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+
+📂 ESTRUCTURA DE ARCHIVOS IMPORTANTES:
+
+
+.
+├── app/
+│   ├── page.tsx              ← 🎯 AQUÍ ESTÁ TODO (edita aquí)
+│   ├── layout.tsx            ← HTML base (casi no editas)
+│   └── globals.css           ← Estilos (no editas mucho)
+│
+├── public/
+│   ├── cerro-negro.jpg       ← Imagen 1 (ya está aquí)
+│   ├── canon-somoto.jpg      ← Imagen 2 (ya está aquí)
+│   └── corn-island.jpg       ← Imagen 3 (ya está aquí)
+│
+├── package.json              ← Dependencias (no editas)
+└── 📚 ARCHIVOS DE AYUDA:
+    ├── COMIENZA_AQUI.txt     ← Estás aquí
+    ├── QUICK_START.txt       ← Para empezar rápido
+    ├── INSTRUCCIONES.md      ← Guía completa
+    ├── PERSONALIZACIONES.md  ← Cómo cambiar todo
+    ├── COMANDOS.txt          ← Referencia de comandos
+    ├── TECNOLOGIA.md         ← Para avanzados
+    ├── RESUMEN_PROYECTO.txt  ← Resumen general
+    └── COMIENZA_AQUI.txt     ← Este archivo
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+
+🔥 LA GUÍA MÁS RÁPIDA (3 PASOS):
+
+
+PASO 1: Abre Visual Code y abre esta carpeta
+        File → Open Folder → [Selecciona la carpeta del proyecto]
+
+
+PASO 2: En la terminal de Visual Code (Ctrl + Backtick):
+        
+        npm install
+        npm run dev
+
+
+PASO 3: Abre en navegador:
+        
+        http://localhost:3000
+
+
+¡LISTO! Ya está corriendo. Ahora ve a app/page.tsx y empieza a editar.
+Guarda con Ctrl+S y verás los cambios al instante en el navegador.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+
+📖 GUÍAS DISPONIBLES (LEE LA QUE TE INTERESA):
+
+
+┌ QUICK_START.txt
+│ • Instrucciones muy cortas
+│ • Pasos numéricos claros
+│ • Ideal si tienes prisa
+└ ⏱️  5 minutos de lectura
+
+
+┌ INSTRUCCIONES.md
+│ • Guía completa y detallada
+│ • Requisitos previos
+│ • Solución de problemas
+│ • Estructura del proyecto
+└ ⏱️  20 minutos de lectura
+
+
+┌ PERSONALIZACIONES.md
+│ • Cómo cambiar textos
+│ • Cómo cambiar colores
+│ • Cómo cambiar imágenes
+│ • Cómo agregar destinos nuevos
+│ • Ejemplos prácticos
+└ ⏱️  15 minutos de lectura
+
+
+┌ COMANDOS.txt
+│ • Referencia de todos los comandos npm
+│ • Qué hace cada comando
+│ • Solución de problemas con comandos
+└ ⏱️  10 minutos de lectura
+
+
+┌ TECNOLOGIA.md
+│ • Stack técnico explicado
+│ • Cómo funcionan las herramientas
+│ • Para gente avanzada
+└ ⏱️  30 minutos de lectura
+
+
+┌ RESUMEN_PROYECTO.txt
+│ • Resumen de todo el proyecto
+│ • Checklist de características
+│ • Referencia rápida
+└ ⏱️  5 minutos de lectura
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+
+❓ RESPUESTAS RÁPIDAS A PREGUNTAS COMUNES:
+
+
+P: ¿Necesito saber programar?
+R: No. Puedes cambiar textos, colores e imágenes fácilmente.
+
+
+P: ¿Dónde edito el contenido?
+R: Abre app/page.tsx - todo está comentado y bien estructurado.
+
+
+P: ¿Puedo cambiar los colores?
+R: Sí. Busca #d4ff00 (amarillo) y #0f110c (negro) y reemplaza.
+
+
+P: ¿Cómo agrego un nuevo destino?
+R: Copia uno del array "expeditions" en app/page.tsx y adapta.
+
+
+P: ¿Cómo cambio el WhatsApp?
+R: Busca el número 50588880000 y reemplázalo por el tuyo.
+
+
+P: ¿Qué pasa si cometo un error?
+R: Presiona Ctrl+Z para deshacer. No pasa nada.
+
+
+P: ¿Puedo desplegar esto en internet?
+R: Sí. Lee INSTRUCCIONES.md al final (sección "DESPLEGAR EN VERCEL").
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+
+⚠️  REQUISITOS ANTES DE EMPEZAR:
+
+
+✅ Tienes Node.js instalado
+   Verifica escribiendo en terminal: node --version
+   Si no lo tienes: https://nodejs.org
+
+
+✅ Tienes Visual Code
+   Si no lo tienes: https://code.visualstudio.com
+
+
+✅ Tienes esta carpeta abierta en Visual Code
+   File → Open Folder
+
+
+✅ Tienes la terminal abierta en Visual Code
+   Ctrl + Backtick (o Terminal → New Terminal)
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+
+🎯 TU PRIMER CAMBIO (PARA VER QUE FUNCIONA):
+
+
+1. Abre app/page.tsx (el archivo con TODO el código)
+
+2. Busca la línea que dice "Tierra" (cerca de la línea 75)
+
+3. Cámbialo a cualquier otra cosa, por ejemplo: "¡Hola!"
+
+4. Presiona Ctrl+S para guardar
+
+5. Ve al navegador y verás el cambio al instante
+
+¡Así funciona! Todo cambio se ve inmediatamente.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+
+🎨 CAMBIOS FRECUENTES:
+
+
+Cambiar color amarillo (acento):
+  → Busca: #d4ff00
+  → Prueba con: #FF6B6B (rojo), #00FF00 (verde)
+
+
+Cambiar nombre de empresa:
+  → Busca: "Nómadas"
+  → Cámbialo a tu nombre
+
+
+Cambiar descripción:
+  → Busca: "Tierra Viva" o cualquier texto
+  → Cámbialo
+
+
+Cambiar número WhatsApp:
+  → Busca: 50588880000
+  → Reemplaza por: +34666777888 (tu número)
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+
+🚀 PRÓXIMOS PASOS:
+
+
+Ahora debes elegir:
+
+1️⃣  Ejecutar el proyecto ahora:
+    Lee → QUICK_START.txt
+
+
+2️⃣  Entender cómo funciona:
+    Lee → INSTRUCCIONES.md
+
+
+3️⃣  Personalizarlo inmediatamente:
+    Lee → PERSONALIZACIONES.md
+
+
+4️⃣  Ver la referencia completa:
+    Lee → RESUMEN_PROYECTO.txt
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+
+💬 RESUMEN:
+
+✓ Tu proyecto está completamente listo
+✓ Solo necesitas ejecutar 2 comandos
+✓ Todo funciona localmente en tu computadora
+✓ Puedes personalizar absolutamente todo
+✓ Está listo para desplegar en internet cuando quieras
+
+
+📝 CHECKLIST RÁPIDO:
+
+□ Tengo Node.js instalado (verifica: node --version)
+□ Tengo Visual Code abierto
+□ Tengo esta carpeta abierta en Visual Code
+□ He leído una de las guías
+□ Estoy listo para empezar
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+
+🎉 ¡VAMOS!
+
+Escoge una opción arriba y comienza.
+
+Si tienes dudas, todas las guías están en esta carpeta.
+
+¡Diviértete construyendo tu sitio de Nómadas Tour! 🚀
+
+
+═══════════════════════════════════════════════════════════════════════════════

@@ -1,0 +1,91 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                                                                              ║
+║                         🚀 COMIENZA AQUÍ 🚀                                 ║
+║                                                                              ║
+║                    Tu proyecto Nómadas Tour está listo                       ║
+║                                                                              ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+
+⏱️  30 SEGUNDOS
+
+
+¿Tienes Node.js instalado?
+
+  node --version
+
+Si no ves versión, descaraga: https://nodejs.org
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+
+⏱️  3 COMANDOS
+
+
+1. npm install
+2. npm run dev
+3. Abre http://localhost:3000
+
+
+¡LISTO!
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+
+📝 EDITAR
+
+
+Abre: app/page.tsx
+
+Busca algo que quieras cambiar
+
+Guarda: Ctrl+S
+
+¡Los cambios se ven al instante!
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+
+🎨 CAMBIOS MÁS COMUNES
+
+
+Nombre: Busca "Nómadas" y cambia
+Color: Busca #d4ff00 y reemplaza
+Textos: Busca lo que quieras cambiar
+WhatsApp: Busca 50588880000 y cambia
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+
+📚 GUÍAS (SI NECESITAS AYUDA)
+
+
+COMIENZA_AQUI.txt     ← Mucha info organizada
+QUICK_START.txt       ← Paso a paso
+PERSONALIZACIONES.md  ← Cómo cambiar todo
+COMANDOS.txt          ← Referencia de npm
+VERIFICACION.txt      ← Si algo falla
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+
+✨ IMPORTANTE
+
+
+Abre Visual Code
+
+File → Open Folder → Elige esta carpeta
+
+Terminal → New Terminal
+
+Escribe los 3 comandos de arriba
+
+¡Listo!
+
+
+═══════════════════════════════════════════════════════════════════════════════

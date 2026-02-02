@@ -1,0 +1,218 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                        REFERENCIA DE COMANDOS                                 ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+Todos estos comandos se ejecutan en la TERMINAL de Visual Code.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+⭐ COMANDOS PRINCIPALES
+
+npm install
+→ Instala todas las dependencias del proyecto
+→ EJECUTAR UNA SOLA VEZ al descargar el proyecto
+→ Crea la carpeta node_modules
+
+npm run dev
+→ Inicia el servidor de desarrollo
+→ Abre http://localhost:3000 en el navegador
+→ Actualiza automáticamente con cada cambio
+→ Presiona Ctrl+C para detener
+
+npm run build
+→ Compila el proyecto para producción
+→ Crea una versión optimizada
+→ Genera carpeta .next
+
+npm start
+→ Ejecuta la versión compilada (después de npm run build)
+→ Usa solo para probar versión de producción localmente
+
+npm run lint
+→ Verifica errores de código
+→ Muestra advertencias de estilo
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+⚙️ COMANDOS DE GESTIÓN
+
+npm --version
+→ Muestra versión de npm instalada
+
+node --version
+→ Muestra versión de Node.js instalada
+
+npm list
+→ Muestra todas las dependencias instaladas
+
+npm update
+→ Actualiza todas las dependencias a versiones nuevas
+
+npm outdated
+→ Muestra qué dependencias tienen versiones más recientes
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🔧 COMANDOS DE DESARROLLO
+
+npm run dev -- -p 3001
+→ Inicia en puerto 3001 (si 3000 está ocupado)
+→ Luego abre http://localhost:3001
+
+npm run dev -- --hostname 0.0.0.0
+→ Accesible desde otra máquina en la red
+→ Ve tu IP: ipconfig (Windows) o ifconfig (Mac/Linux)
+
+Ctrl+C
+→ Detiene el servidor en desarrollo
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📦 COMANDOS CON DEPENDENCIAS
+
+npm install nombre-paquete
+→ Instala un nuevo paquete
+→ Ejemplo: npm install axios
+
+npm install --save-dev nombre-paquete
+→ Instala como dependencia de desarrollo
+→ Ejemplo: npm install --save-dev eslint
+
+npm uninstall nombre-paquete
+→ Desinstala un paquete
+
+npm install --legacy-peer-deps
+→ Instala ignorando conflictos de versiones (último recurso)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🔍 COMANDO DE BÚSQUEDA Y LIMPIEZA
+
+npm cache clean --force
+→ Limpia el caché de npm
+→ Usa si tienes problemas de instalación
+
+rm -rf node_modules
+→ Elimina la carpeta node_modules
+→ Luego ejecuta npm install para reinstalar
+
+rm -rf .next
+→ Elimina carpeta de compilación
+→ Usado cuando tienes errores de build
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🚀 FLUJO TÍPICO DE DESARROLLO
+
+# Primera vez
+npm install              # Instala dependencias
+npm run dev              # Inicia servidor
+
+# Desarrollo diario
+npm run dev              # Ya está instalado, solo inicia
+
+# Cuando terminas o quieres pausar
+Ctrl+C                   # Detiene servidor
+
+# Antes de desplegar
+npm run build            # Compila para producción
+npm start                # Prueba compilación local
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+❌ SOLUCIÓN DE PROBLEMAS CON COMANDOS
+
+Problema: "npm: command not found"
+→ Node.js no instalado. Descargarlo de https://nodejs.org
+
+Problema: "EACCES: permission denied"
+→ Permiso denegado (Mac/Linux)
+→ Solución: sudo npm install
+
+Problema: "port 3000 is already in use"
+→ Otro proceso usa puerto 3000
+→ Solución: npm run dev -- -p 3001
+
+Problema: Comando se cuelga
+→ Presiona Ctrl+C varias veces
+→ Cierra terminal y abre una nueva
+
+Problema: "npm ERR! code E404"
+→ Paquete no existe
+→ Verifica nombre del paquete en npmjs.com
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📚 INFORMACIÓN SOBRE EL PROYECTO
+
+npm ls
+→ Muestra árbol de dependencias
+
+cat package.json
+→ Muestra contenido de package.json (dependencias instaladas)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🔒 SEGURIDAD
+
+npm audit
+→ Busca vulnerabilidades de seguridad
+
+npm audit fix
+→ Arregla vulnerabilidades automáticamente
+
+npm audit fix --force
+→ Arregla incluso con cambios de versión (cuidado)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🔗 GIT (SI USAS GITHUB)
+
+git init
+→ Inicia repositorio git
+
+git add .
+→ Prepara todos los archivos para commit
+
+git commit -m "mensaje"
+→ Guarda cambios: git commit -m "Cambié los colores"
+
+git push
+→ Sube cambios a GitHub
+
+git pull
+→ Descarga cambios de GitHub
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+💾 SHORTCUTS ÚTILES EN TERMINAL
+
+Ctrl+C              → Detiene proceso actual
+Ctrl+L              → Limpia pantalla de terminal
+↑ / ↓               → Historial de comandos
+Tab                 → Autocompletado
+Ctrl+A              → Va al inicio de la línea
+Ctrl+E              → Va al final de la línea
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📋 PROCESO COMPLETO: DE CERO A DESPLIEGUE
+
+1. npm install                    # Instala dependencias
+2. npm run dev                    # Prueba localmente
+3. (Edita app/page.tsx)
+4. npm run build                  # Compila para producción
+5. Sube a GitHub (git push)
+6. En vercel.com: conecta repositorio
+7. Vercel auto-deploya en cada push
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ TIP FINAL
+
+La mayoría de las veces solo usarás:
+- npm install      (una sola vez)
+- npm run dev      (desarrollo diario)
+- Ctrl+C           (cuando terminas)
+
+¡El resto de comandos son para casos especiales!

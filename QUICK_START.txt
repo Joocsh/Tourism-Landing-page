@@ -1,0 +1,96 @@
+╔════════════════════════════════════════════════════════════════════════════╗
+║           NÓMADAS TOUR - GUÍA RÁPIDA DE INICIO EN 5 MINUTOS                ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+✅ REQUISITO: Tener Node.js instalado
+   Verifica escribiendo en terminal: node --version
+   (Si no lo tienes: descárgalo de https://nodejs.org)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+PASO 1: ABRE VISUAL CODE
+   • Abre Visual Code
+   • File → Open Folder → Selecciona la carpeta del proyecto
+
+PASO 2: ABRE LA TERMINAL
+   • Presiona: Ctrl + Backtick (Windows/Linux) o Cmd + Backtick (Mac)
+   • O: Terminal → New Terminal
+
+PASO 3: INSTALA LAS DEPENDENCIAS
+   Escribe en la terminal:
+   
+   npm install
+   
+   (Espera a que termine - puede tardar 2-5 minutos)
+
+PASO 4: INICIA EL SERVIDOR
+   En la misma terminal, escribe:
+   
+   npm run dev
+   
+   Verás algo como:
+   ▲ Next.js 16.0.10
+   - Local:        http://localhost:3000
+
+PASO 5: ABRE EN EL NAVEGADOR
+   • Ve a: http://localhost:3000
+   • ¡Verás Nómadas Tour cargada!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+EDITAR EL PROYECTO
+
+   Abre: app/page.tsx
+
+   Puedes cambiar:
+   • Textos: busca las palabras que quieras cambiar
+   • Destinos: array "expeditions" (línea 15)
+   • Colores: códigos como #0f110c, #d4ff00
+   • Imágenes: URLs en el array expeditions
+
+   Guarda con Ctrl+S y verás los cambios al instante en el navegador
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+COMANDOS ÚTILES
+
+   npm run dev        → Inicia servidor de desarrollo (RECOMENDADO)
+   npm run build      → Compila para producción
+   npm start          → Ejecuta versión compilada
+   npm run lint       → Verifica errores de código
+   Ctrl+C             → Detiene el servidor
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ESTRUCTURA DEL PROYECTO
+
+   app/page.tsx              ← AQUÍ ESTÁ TODO (edita aquí)
+   app/layout.tsx            ← Layout general
+   app/globals.css           ← Estilos globales
+   public/                   ← Las 3 imágenes
+   package.json              ← Dependencias
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+PROBLEMAS COMUNES
+
+❌ "npm: command not found"
+   → Instala Node.js: https://nodejs.org
+
+❌ El puerto 3000 ya está en uso
+   → Ejecuta: npm run dev -- -p 3001
+   → Abre: http://localhost:3001
+
+❌ Las imágenes no se cargan
+   → Verifica que los archivos existan en /public
+   → Usa rutas: /cerro-negro.jpg, /canon-somoto.jpg, /corn-island.jpg
+
+❌ La página no se actualiza
+   → Guarda el archivo (Ctrl+S)
+   → Recarga el navegador (F5)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+SIGUIENTE: Lee INSTRUCCIONES.md para más detalles
+
+¡Listo! Ahora puedes comenzar a desarrollar. 🚀
